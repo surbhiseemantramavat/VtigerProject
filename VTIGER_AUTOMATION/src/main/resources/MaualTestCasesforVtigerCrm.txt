@@ -1,0 +1,44 @@
+TC_VT_001====>verify user is able to click on contacts link
+              - open browser and enter URL
+	      - Enter valid credentials
+	      - click on contacts link
+expected result = contacts page sbd
+
+
+
+TC_VT_002====>verify user is able to create contacts with mandatory fields
+	       - open browser and enter URL
+	      - Enter valid credentials
+	      - click on contacts link
+	      - click on create contacts icon(+)
+	     -  enter last name
+	     - click on save button 
+expected result = contacts should be created with last name
+
+
+TC_VT_011====>>verify user is able to click on organization link
+              - open browser and enter URL
+	      - Enter valid credentials
+	      - click on organization link
+expected result = organization page sbd
+
+
+TC_VT_012====>verify user is able to create organization with mandatory fields
+	       - open browser and enter URL
+	      - Enter valid credentials
+	      - click on organization link
+	      - click on create oraganization icon(+)
+	     -  enter organization name
+	     - click on save button 
+expected result = organization should be created with organization name
+
+
+TC_VT_013====>verify user is able to create contact by adding organization fields
+	       - open browser and enter URL
+	      - Enter valid credentials
+	      - click on contact link
+	      - click on create contact icon(+)
+	     -  enter last name
+	     - click on (+) icon of adding organization and select any organization
+	     -click on save button
+expected result = contact should be created with organization name
